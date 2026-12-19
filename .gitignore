@@ -1,0 +1,49 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+.env.*
+*.env
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Raw dataset (keep local)
+data/raw/*.csv
+
+# Processed datasets: ignore split CSVs, include cleaned dataset required by app.py
+data/processed/*.csv
+!data/processed/seoul_bike_cleaned.csv
+
+# Model artifacts: ignore stray artifacts, include runtime artifacts required by app.py
+models/*.joblib
+models/*.json
+!models/best_model_pipeline.joblib
+!models/preprocessor.joblib
+!models/model_metadata.json
+
+# Keep folder structure tracked
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
+!reports/figures/.gitkeep
+
+# Note: reports/figures/*.png and reports/*.csv are intentionally NOT ignored
+# because app.py and README.md require them at runtime.
+
+# Temporary, OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tmp
+*.bak
+*.swp
+*~

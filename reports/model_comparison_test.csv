@@ -1,0 +1,15 @@
+Model,Target Transform,CV_RMSE_mean,MAE,MSE,RMSE,R2,Selected
+HistGradientBoosting,raw,318.13,229.25,90244.54,300.41,0.7308,False
+HistGradientBoosting (Tuned),raw,317.41,245.61,97696.35,312.56,0.7086,False
+Random Forest,raw,311.06,251.21,112744.71,335.77,0.6637,True
+Random Forest (Tuned),raw,311.06,251.21,112744.71,335.77,0.6637,False
+Gradient Boosting (Tuned),raw,314.34,263.95,117086.43,342.18,0.6508,False
+Gradient Boosting,raw,323.96,270.04,122125.79,349.47,0.6357,False
+Gradient Boosting,log1p,403.35,270.32,136239.07,369.11,0.5936,False
+Random Forest,log1p,336.38,278.6,141684.56,376.41,0.5774,False
+Decision Tree,log1p,360.12,275.75,145775.16,381.81,0.5652,False
+Decision Tree,raw,366.4,285.21,146161.56,382.31,0.5641,False
+HistGradientBoosting,log1p,370.48,297.89,147565.62,384.14,0.5599,False
+Linear Regression,log1p,615.28,463.88,337320.15,580.79,-0.0061,False
+Baseline (Mean),raw,685.7,472.07,363741.41,603.11,-0.0849,False
+Linear Regression,raw,567.1,504.53,368663.13,607.18,-0.0996,False

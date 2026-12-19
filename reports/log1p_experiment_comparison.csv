@@ -1,0 +1,6 @@
+Model,CV_RMSE_raw,CV_RMSE_log1p,Test_MAE_raw,Test_MAE_log1p,Test_RMSE_raw,Test_RMSE_log1p,Test_R2_raw,Test_R2_log1p,RMSE_Delta (log1p - raw),R2_Delta (log1p - raw)
+Linear Regression,567.1,615.28,504.53,463.88,607.18,580.79,-0.0996,-0.0061,-26.39,0.0935
+Decision Tree,366.4,360.12,285.21,275.75,382.31,381.81,0.5641,0.5652,-0.5,0.0011
+Random Forest,311.06,336.38,251.21,278.6,335.77,376.41,0.6637,0.5774,40.64,-0.0863
+Gradient Boosting,323.96,403.35,270.04,270.32,349.47,369.11,0.6357,0.5936,19.64,-0.0421
+HistGradientBoosting,318.13,370.48,229.25,297.89,300.41,384.14,0.7308,0.5599,83.73,-0.1709

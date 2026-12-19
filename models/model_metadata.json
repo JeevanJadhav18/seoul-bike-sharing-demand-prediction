@@ -1,0 +1,102 @@
+{
+  "best_model_name": "Random Forest",
+  "target_transform": "raw",
+  "best_params": {},
+  "selection_criterion": "Lowest 5-fold TimeSeriesSplit CV RMSE on train_operational.csv",
+  "model_features": [
+    "Hour",
+    "Temperature(\u00b0C)",
+    "Humidity(%)",
+    "Wind speed (m/s)",
+    "Visibility (10m)",
+    "Dew point temperature(\u00b0C)",
+    "Solar Radiation (MJ/m2)",
+    "Rainfall(mm)",
+    "Snowfall (cm)",
+    "Year",
+    "Month",
+    "Day",
+    "DayOfWeek",
+    "IsWeekend",
+    "IsRushHour",
+    "Hour_sin",
+    "Hour_cos",
+    "Month_sin",
+    "Month_cos",
+    "DayOfWeek_sin",
+    "DayOfWeek_cos",
+    "IsRaining",
+    "IsSnowing",
+    "Seasons",
+    "Holiday"
+  ],
+  "numeric_features": [
+    "Hour",
+    "Temperature(\u00b0C)",
+    "Humidity(%)",
+    "Wind speed (m/s)",
+    "Visibility (10m)",
+    "Dew point temperature(\u00b0C)",
+    "Solar Radiation (MJ/m2)",
+    "Rainfall(mm)",
+    "Snowfall (cm)",
+    "Year",
+    "Month",
+    "Day",
+    "DayOfWeek",
+    "IsWeekend",
+    "IsRushHour",
+    "Hour_sin",
+    "Hour_cos",
+    "Month_sin",
+    "Month_cos",
+    "DayOfWeek_sin",
+    "DayOfWeek_cos",
+    "IsRaining",
+    "IsSnowing"
+  ],
+  "categorical_features": [
+    "Seasons",
+    "Holiday"
+  ],
+  "target_column": "Rented Bike Count",
+  "non_functioning_rule": "If Functioning Day == 'No', predict 0. Otherwise run regression pipeline and clip >= 0.",
+  "train_operational_rows": 6936,
+  "test_operational_rows": 1529,
+  "train_date_range": [
+    "2017-12-01",
+    "2018-09-17"
+  ],
+  "test_date_range": [
+    "2018-09-20",
+    "2018-11-30"
+  ],
+  "test_seasons_limitation": "Chronological 80/20 test set contains Autumn only (2018-09-19 to 2018-11-30).",
+  "cv_metrics_winner": {
+    "CV_RMSE_mean": 311.06,
+    "CV_R2_mean": 0.6579
+  },
+  "test_operational_metrics_winner": {
+    "MAE": 251.2134,
+    "MSE": 112744.7145,
+    "RMSE": 335.7748,
+    "R2": 0.6637
+  },
+  "test_full_system_metrics_winner": {
+    "rows_total": 1752,
+    "rows_operational": 1529,
+    "rows_non_functioning_zeroed": 223,
+    "MAE": 219.2382,
+    "MSE": 98394.2172,
+    "RMSE": 313.6785,
+    "R2": 0.7384
+  },
+  "library_versions": {
+    "python": "3.13.7",
+    "sklearn": "1.10.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "joblib": "1.6.0"
+  },
+  "random_state": 42
+}
